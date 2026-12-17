@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" fill="none">
+  <!-- Main squircle frame with ~10% outer margin (28..228) and high contrast stroke for both light & dark themes -->
+  <rect x="28" y="28" width="200" height="200" rx="44" fill="#121A24" stroke="#E45A34" stroke-width="6"/>
+  <!-- Subtle technical grid inside frame -->
+  <g stroke="#2B3E50" stroke-width="1.5" opacity="0.65">
+    <line x1="78" y1="34" x2="78" y2="222"/>
+    <line x1="128" y1="34" x2="128" y2="222"/>
+    <line x1="178" y1="34" x2="178" y2="222"/>
+    <line x1="34" y1="78" x2="222" y2="78"/>
+    <line x1="34" y1="128" x2="222" y2="128"/>
+    <line x1="34" y1="178" x2="222" y2="178"/>
+  </g>
+  <!-- Expo-Out cubic bezier motion curve -->
+  <path d="M 60 190 C 86 190, 92 78, 194 68" stroke="#FBF2D1" stroke-width="10" stroke-linecap="round"/>
+  <!-- Bezier tangent handle -->
+  <line x1="88" y1="100" x2="152" y2="68" stroke="#3C84EC" stroke-width="3.5" stroke-dasharray="5 5"/>
+  <circle cx="152" cy="68" r="7" fill="#3C84EC" stroke="#FBF2D1" stroke-width="2.5"/>
+  <!-- Start keyframe diamond -->
+  <polygon points="60,174 76,190 60,206 44,190" fill="#E45A34" stroke="#FBF2D1" stroke-width="3"/>
+  <!-- End keyframe diamond -->
+  <polygon points="194,52 210,68 194,84 178,68" fill="#D6FD7C" stroke="#121A24" stroke-width="3"/>
+  <!-- 4-point editorial sparkle motif -->
+  <path d="M 184 148 Q 184 176 212 176 Q 184 176 184 204 Q 184 176 156 176 Q 184 176 184 148 Z" fill="#FCD5B4"/>
+</svg>
