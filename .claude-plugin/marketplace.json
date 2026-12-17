@@ -1,0 +1,13 @@
+{
+  "name": "motion-graphics-director-marketplace",
+  "owner": {
+    "name": "amonzinhomail"
+  },
+  "plugins": [
+    {
+      "name": "motion-graphics-director",
+      "source": "./",
+      "description": "Direção de arte, rigging articulado por código, paralaxe, DoF e legendas editoriais para Motion Graphics 9:16 e 16:9."
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "motion-graphics-director",
+  "version": "1.1.0",
+  "description": "Direção de arte, sistemas de cores HEX, curvas ease-in/out, texturas táteis, rigging articulado de personagens por código (zero IA para pessoas), proporção/perspectiva em paralaxe, DoF por plano focal e tipografia/legendas editoriais para Motion Graphics 9:16 e 16:9.",
+  "author": {
+    "name": "amonzinhomail"
+  },
+  "repository": "https://github.com/amonzinhomail/motion-graphics-director",
+  "skills": "./skills",
+  "agents": [
+    "./agents/motion-qa-reviewer.md"
+  ]
+}
