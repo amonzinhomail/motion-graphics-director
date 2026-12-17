@@ -2,3 +2,7 @@
 Thumbs.db
 *.tmp
 *.log
+tts/.env
+tts/output_audio/
+tts/__pycache__/
+

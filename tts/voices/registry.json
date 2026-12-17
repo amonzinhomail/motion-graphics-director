@@ -1,0 +1,55 @@
+{
+  "default_mode": "mock",
+  "local_endpoint": "http://127.0.0.1:8765/generate",
+  "sample_rate": 48000,
+  "speakers": {
+    "arthur": {
+      "engine": "local",
+      "ref_audio": "voices/refs/arthur.wav",
+      "language": "pt",
+      "speed": 0.96,
+      "voice_id": "",
+      "cloud_provider": "elevenlabs"
+    },
+    "clara": {
+      "engine": "local",
+      "ref_audio": "voices/refs/clara.wav",
+      "language": "pt",
+      "speed": 1.0,
+      "voice_id": "",
+      "cloud_provider": "elevenlabs"
+    },
+    "henrique": {
+      "engine": "local",
+      "ref_audio": "voices/refs/henrique.wav",
+      "language": "pt",
+      "speed": 0.92,
+      "voice_id": "",
+      "cloud_provider": "elevenlabs"
+    },
+    "julia": {
+      "engine": "local",
+      "ref_audio": "voices/refs/julia.wav",
+      "language": "pt",
+      "speed": 1.03,
+      "voice_id": "",
+      "cloud_provider": "elevenlabs"
+    },
+    "tomas": {
+      "engine": "local",
+      "ref_audio": "voices/refs/tomas.wav",
+      "language": "pt",
+      "speed": 0.98,
+      "voice_id": "",
+      "cloud_provider": "elevenlabs"
+    },
+    "radio": {
+      "engine": "local",
+      "ref_audio": "voices/refs/radio.wav",
+      "language": "pt",
+      "speed": 1.0,
+      "voice_id": "",
+      "cloud_provider": "azure"
+    }
+  }
+}
