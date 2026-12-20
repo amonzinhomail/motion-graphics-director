@@ -18,7 +18,7 @@ Todo o conhecimento contido neste plugin foi destilado de análise forense frame
 
 ## Componentes do Bundle
 
-- **Regras sempre ativas (`rules/AGENTS.md`):** 10 princípios universais (No Dead Frame, zero crossfade genérico, câmeras `ease-in/ease-out`, disciplina cromática 85/10/5, manifesto anti-clickbait, Safe Zones 9:16, personagens 100% por código, proporção/paralaxe fiel e DoF por plano focal).
+- **Regras sempre ativas (`rules/AGENTS.md`):** 13 princípios universais (No Dead Frame, zero crossfade genérico, câmeras `ease-in/ease-out`, disciplina cromática 85/10/5, manifesto anti-clickbait, Safe Zones 9:16, personagens 100% por código, proporção/paralaxe fiel, DoF por plano focal, direção de cinema, backup automático no GitHub e **voz/narração fornecida pelo usuário** com entrega do texto completo sem cortes).
 - **Skills sob demanda (`skills/`):**
   - `motion-direction` — Seleção de arquétipo, estrutura de atos, transições, direção de cenários/personagens em paralaxe e referências forenses completas dos 4 estilos.
   - `kinetic-subtitles` — Os 4 sistemas de legendas/tipografia editorial e biblioteca de 8 animações tipográficas com timings exatos.

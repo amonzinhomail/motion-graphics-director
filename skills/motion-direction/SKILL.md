@@ -60,7 +60,8 @@ Mapeie cada troca de cena para uma das **6 famílias validadas**:
    - Todo movimento de câmera (*push-in*, *pan*, paralaxe) usa curvas suaves **`ease-in / ease-out`** (`power2.inOut` / `sine.inOut`).
    - Em cenas com foco em personagem ou objeto-herói, desfoque o fundo (`2,5–5,5 px`) preservando o plano de apoio (chão/banco) nítido por meio de DoF em duas camadas mascaradas (receita exata em `motion-tokens-and-craft`).
 
-## Passo 5: Complementar com Tipografia e Tokens
+## Passo 5: Complementar com Tipografia, Tokens e Fluxo de Áudio
 
 - Para configurar legendas, fontes e animações de texto, carregue a skill `kinetic-subtitles`.
 - Para aplicar paletas HEX exatas, `cubic-bezier`, receitas CSS/SVG de backgrounds, rigging articulado em `(0, 0)`, *cloth-wave* e DoF por zona de foco, carregue a skill `motion-tokens-and-craft`.
+- **Fluxo de Voz/Narração:** Não gere voz por conta própria. Entregue o texto completo da narração/falas **sem cortes e sem marcações técnicas**, informe **quantas e quais vozes** precisam ser geradas e **aguarde o arquivo de áudio do usuário** para sincronizar e montar o vídeo.
