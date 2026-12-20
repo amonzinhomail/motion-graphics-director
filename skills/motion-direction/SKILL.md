@@ -46,11 +46,12 @@ Mapeie cada troca de cena para uma das **6 famílias validadas**:
 
 ## Passo 4: Direção de Cenários, Personagens por Código, Paralaxe & DoF
 
-1. **Separação Estrita Cenário (Asset) vs Personagem (Código):**
-   - Gere ou ilustre *plates* limpos **apenas com cenários e objetos de fundo** (sem pessoas congeladas e sem letreiros estáticos que precisem animar).
-   - Construa **todos os personagens, props dinâmicos e tipografia em código otimizado** (SVG hierárquico + GSAP/JS) para garantir movimento real de **pernas, joelhos, braços, cotovelos, cabeça, olhos/pupilas, piscadas, sobrancelhas, boca e expressões**.
-2. **Auditoria de Geometria & Proporção em Paralaxe (Obrigatória antes de animar):**
-   - Sobreponha um grid de coordenadas nos *plates* de cenário para medir a altura real de referências arquitetônicas (portas, cercas, bancos, bicicletas, horizonte `y_horizon`).
+1. **Separação Estrita Cenário (Asset) vs Personagem (Código) & Cenários Únicos Evolutivos:**
+   - Mapeie apenas os locais reais do roteiro e crie **um cenário único e distinto para cada local** (principal, secundário, anexo/plantação, externa — mesma estética, mas layout e detalhes próprios; nunca reutilize o mesmo cenário para lugares diferentes).
+   - **Estado Vivo do Cenário:** Versione os elementos do mesmo cenário conforme a linha do tempo da história (ex.: prateleiras vazias no início → suprimentos do fundo falso adicionados → estante de plantação montada), para o ambiente evoluir junto com a narração.
+   - Gere ou ilustre *plates* limpos **apenas com cenários e objetos de fundo** (sem pessoas congeladas), mantendo **todos os personagens, props dinâmicos e tipografia em código otimizado** (SVG hierárquico + GSAP/JS) com movimento real de **pernas, joelhos, braços, cotovelos, cabeça, olhos/pupilas, piscadas, sobrancelhas, boca e expressões**.
+2. **Auditoria de Geometria, Altura Humana & Proporção em Paralaxe (Obrigatória antes de animar):**
+   - Use portas, bancadas, prateleiras e tetos do cenário como régua para calibrar o tamanho do personagem: **um adulto em cena interna deve ter `~75%–85%` da altura de uma porta padrão**, nunca minúsculo num cômodo pequeno nem maior que a estrutura.
    - Aplique escala linear em perspectiva: quanto mais perto da câmera (maior `y` no solo), maior o personagem; ao caminhar para o fundo da cena, reduza a escala continuamente via `scale(y) ∝ (y - y_horizon)`.
    - Valide poses funcionais em **múltiplos instantes da cena (início, meio e fim)** com snapshots antes do render final:
      - *Caminhada:* pés sempre tocando o solo transitável (nunca atravessando/subindo cercas ou flutuando).
